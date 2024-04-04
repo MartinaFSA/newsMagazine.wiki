@@ -9,7 +9,7 @@ The database contains a schema called articles_archive, this is meant to store a
  
 Once this project is finished I will update the architecture diagrams. Currently this is how it's looking:
 ![General architecure, frontend connects with rest API which communicates with the database](https://github.com/MartinaFSA/newsMagazine/tree/master/public/Architecture_General.png)
-
+![General architecure, frontend connects with rest API which communicates with the database](https://github.com/MartinaFSA/newsMagazine/tree/master/public/Architecture_General.png)
 
 ## 2) Access and roles
 Every **user** has unrestricted **_read_** permissions since no private information is displayed on the site.
